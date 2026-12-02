@@ -1,18 +1,18 @@
 class Flex < Formula
   desc "Fast Lexical Analyzer, generates Scanners (tokenizers)"
   homepage "https://github.com/westes/flex"
-  url "https://github.com/westes/flex/releases/download/v2.7.13/flex-2.7.13.tar.gz"
-  sha256 "f4bf0b01ab663e38051c66b84418138ed6b8b1f84262d655703f710cc0bfa549"
+  url "https://github.com/westes/flex/releases/download/v2.7.15/flex-2.7.15.tar.gz"
+  sha256 "662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3"
   license "BSD-2-Clause"
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "a5240f3a1672deb97e340b2605a5520f86ed5a5bbf5a7e36d7b44cc0af731da4"
-    sha256 cellar: :any, arm64_golden_gate: "69d7c0de93d5128ac594b2f02cbd5b50e9423390cb309b1aeb45d086d92f4657"
-    sha256 cellar: :any, arm64_tahoe:       "facc8df324b102fbbe3bbd0620171142955d49db987a7973f0ad820ee7988cab"
-    sha256 cellar: :any, arm64_sequoia:     "95ac685fd72a2d2a2335e1a8173f946b5bd39a09d1a6b2662d28b110a55367a9"
-    sha256               arm64_linux:       "5dd599cca3f1e8946a3a9ca6f05318b7871f49e658468c038d8abfdb79b269f5"
-    sha256               x86_64_linux:      "174f92edb20ee1f89dc0b9ec6046a35c6c9cd7783b182d313191e3f44e38c4d4"
+    manifest_sha256 "60ddaaabca39c28f862d583209cddac7ef5acb39c1682b21070207da884696ee"
+    sha256 cellar: :any, arm64_golden_gate: "d31592d3f45c5566e692abf29f4eaaf704564415c28d7cdf629726869a6e77de"
+    sha256 cellar: :any, arm64_tahoe:       "21d405578fedf4ba3ac199925bd71d5c8bf0d392301b0bbf79f3872edb73c054"
+    sha256 cellar: :any, arm64_sequoia:     "1f61e51b573b3197815d6d66b02b769c3d83d7b3c75acdd4f6bb91e0aec18c7f"
+    sha256               arm64_linux:       "1f25f58dbb13046d43909874eee983dc759e389999797381a1e9ea5b2261c55b"
+    sha256               x86_64_linux:      "6f1febc6d50a82b2646a736a0fa9c8957362a1ab92ac60b2a6bc0c7b10c64a0f"
   end
 
   head do
@@ -47,10 +47,6 @@ class Flex < Formula
 
       system "./autogen.sh"
     end
-
-    # Fix segmentation fault during install on Ubuntu 18.04 (caused by glibc 2.26+),
-    # remove with the next release
-    ENV.append "CPPFLAGS", "-D_GNU_SOURCE" if OS.linux?
 
     system "./configure", *std_configure_args,
                           "--disable-silent-rules",
