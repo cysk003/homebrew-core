@@ -3,18 +3,18 @@ class Djlint < Formula
 
   desc "Lint & Format HTML Templates"
   homepage "https://djlint.com"
-  url "https://files.pythonhosted.org/packages/04/16/b152b1908921108d8a5d6877df56da5182177c958b462d9b0bdefb617b53/djlint-1.54.2.tar.gz"
-  sha256 "4ee5783cb0b31efe239a4edf467dead6bed45d882980b5edf3cebc43a0c5ff38"
+  url "https://files.pythonhosted.org/packages/64/ad/c12d6adc25204eb7e0a13b44525892d690e39a00e9ab0b15a20b9381e36c/djlint-1.54.5.tar.gz"
+  sha256 "64487151b0cf2b764f2711f9e7aebf05f6cbf98f63632c66a9ced874b3d77a4f"
   license "GPL-3.0-or-later"
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "6b6c3adc601ca38df4d84a0e20edafe0e30bcf3490a65b44323cde30909a749c"
-    sha256 cellar: :any, arm64_golden_gate: "5baad78034f487ebf972ee96eaf3a07ea128fd0eaa01cb4634f1b38547802e0c"
-    sha256 cellar: :any, arm64_tahoe:       "f01d31b411e87b245ee05b07a5d973c586cdf38e1e372109057c83d60b8af0c3"
-    sha256 cellar: :any, arm64_sequoia:     "a80cdc89cb483235cddcbce672c6fa5085e31759ba780ff50ca390d469cc592f"
-    sha256 cellar: :any, arm64_linux:       "6ec03f191fddd074cefe5f585d4f1d60671694a7b3c3b0775565ba3002034293"
-    sha256 cellar: :any, x86_64_linux:      "3935d06b1f00dd0e889856dd0a653ee4c88e7e007c29fe07e014c6c1fa6c22c3"
+    manifest_sha256 "d4f4ec48a247c0e7ace5645216b7ef55b50b667f4f1712a8acc0ef21d478c1b6"
+    sha256 cellar: :any, arm64_golden_gate: "020676dc7b395e0c89924cc72d655922e06f434fd8d05c36d1c3067dade00a04"
+    sha256 cellar: :any, arm64_tahoe:       "c192e5829b570e500ebc6552bcf4d5eb9285b1d584f164ddac37438e919f3bf5"
+    sha256 cellar: :any, arm64_sequoia:     "d2e6270fc785daba6b646180a680e0d3847f0293e1faa3f45f45f7856469f589"
+    sha256 cellar: :any, arm64_linux:       "326b878170e29218cfda83868c712eefdd84907efb32e3d77acba6ecc74ce90b"
+    sha256 cellar: :any, x86_64_linux:      "fe6d46a833ade4c2fb5629d3eb689d338d4ab93f64e7e0d46766163f9e66c218"
   end
 
   depends_on "libyaml"
@@ -56,8 +56,8 @@ class Djlint < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/fa/b8/61d96601b737305a04161da340499cbb3299029d4ea0f9c717bc35977c2b/regex-2026.11.25.tar.gz"
-    sha256 "d3ea8d9698f13f3fd08c65f9bed0bb07bcfff80b61dfa14d86b8cc398f886588"
+    url "https://files.pythonhosted.org/packages/a3/50/bb8d8b1a075eaa627f45adea2e24d3b353fb1f0905914617daa742e68b15/regex-2026.12.2.tar.gz"
+    sha256 "1d7cb427e5d86beb77bfa298a648f6079a31b261baec467b15b134b33c31fed1"
   end
 
   def install
