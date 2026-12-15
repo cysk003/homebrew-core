@@ -151,7 +151,6 @@ jobs:
               except:
                 - Formula/b/bash-completion@2.rb
                 - Formula/i/icu4c@79.rb
-                - Formula/lib/libxml++@5.rb
                 - Formula/o/openssl@4.rb
                 - Formula/p/postgresql@19.rb
                 - Formula/p/python@3.15.rb
@@ -268,6 +267,7 @@ jobs:
                 llvm|\
                 lovable-oj|\
                 mame|\
+                mesheryctl|\
                 metashell|\
                 mycli|\
                 node|\
@@ -282,7 +282,8 @@ jobs:
                 swift|\
                 texlive|\
                 v8|\
-                vtk\
+                vtk|\
+                workerd\
                 )(@[0-9.]+)?.rb"
               keep_if_no_match: true
               allow_any_match: true
