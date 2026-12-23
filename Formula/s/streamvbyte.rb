@@ -1,18 +1,18 @@
 class Streamvbyte < Formula
   desc "Fast integer compression in C"
   homepage "https://fast-pack.github.io/streamvbyte/"
-  url "https://github.com/fast-pack/streamvbyte/archive/refs/tags/v3.2.2.tar.gz"
-  sha256 "601a945ec20b9c2e420cfcf69868c7201b0c139331e1a9be698e23b5110322d9"
+  url "https://github.com/fast-pack/streamvbyte/archive/refs/tags/v3.3.1.tar.gz"
+  sha256 "a27470a28eb32b1cbb51726732503b17cc913f302bc2ad304d26c17e73bda5b9"
   license "Apache-2.0"
   head "https://github.com/fast-pack/streamvbyte.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d7fda7f451305318bb7b46971407d18e4dc3538f790ddbe467aeb5beaf1c1b43"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "91b056888837dd7f8de57091b7835d0e87c08a520fa5505490d43919580545a2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "94634654a99fbd386d365b13791873f4ca9122124783b142bb65a4c0c2809a22"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d9c02c3b340764636540f0dc68a9cb4adc7526b80d679a79b49272893eeb37e1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fce3c2db3524360bc33bcdf661c25ea9de2a8182c5e850a34b21490e294393e9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cf58b7a54bc13bd3cc77e6107c66e3317603d1f2be7c3c969f346a1a2492cba2"
+    manifest_sha256 "22406f1de15d4e8908e330465f212e57c3902dca5b61f7e04ec8219663e61d75"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9d82f9bb4a94514a6b6171541ff50f6812c381311c1355cce13149b22286e773"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72575414f7b633e7125c2b8a00ad697c7baf746432b4c8c04ffe7afa895f8ec1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fbaa60b88f02b8744627a67aceeeeb5ceef83490a3f640d7228ef9e89fd8aa6d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "30bd4d558e1e5f72f757361590736d0a2a1f65a922d0c85828fa7534352fb2cd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0103483211c1f6a7469a94d8ee2de750de64e8d2b84a2c5ff3dc2ef7f711da40"
   end
 
   depends_on "cmake" => :build
